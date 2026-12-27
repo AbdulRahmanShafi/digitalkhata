@@ -1,0 +1,21 @@
+{
+  "name": "آسان ڈیجیٹل کھاتہ",
+  "short_name": "ڈیجیٹل کھاتہ",
+  "description": "آسان آف لائن ڈیجیٹل ادھار کھاتہ — گوگل شیٹ کلاؤڈ بیک اپ کے ساتھ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F7F4",
+  "theme_color": "#0F5132",
+  "lang": "ur",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230F5132'/%3E%3Cpath d='M200 100h112v44l32 52v192c0 24-20 44-44 44h-88c-24 0-44-20-44-44V196l32-52v-44z' fill='%23FFFFFF'/%3E%3Crect x='194' y='88' width='124' height='28' rx='10' fill='%23D1FAE5'/%3E%3Crect x='184' y='250' width='144' height='74' rx='14' fill='%23E8F3EC'/%3E%3Cpath d='M220 287h72' stroke='%230F5132' stroke-width='16' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
